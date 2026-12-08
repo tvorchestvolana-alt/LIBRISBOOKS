@@ -1,0 +1,9 @@
+// Демонстрационные записи. Удалите их перед публикацией реального каталога.
+window.LIBRIS_SETTINGS = { demo: true };
+window.LIBRIS_BOOKS = [
+ {id:'heartbreak-hotel',title:'Отель разбитых сердец',original:'The Heartbreak Hotel',author:'Эллен О’Кловер',genre:'Любовные романы',cover:'assets/heartbreak.jpg',featured:true,demo:true,added:'2026-12-08',teaser:'Здесь рады вам и вашему багажу.',description:'Здесь рады вам и вашему багажу.\n\nДемонстрационная карточка для проверки оформления. Полная аннотация и готовый перевод не добавлены.',tropes:[],files:[]},
+ {id:'demo-letters',title:'Письма к зиме',author:'Пример автора',genre:'Любовные романы',color:'#394d56',featured:true,demo:true,added:'2026-12-07',teaser:'Тихая зимняя история. Пример оформления книжной карточки.',description:'Вымышленная демонстрационная книга. Здесь может размещаться полная аннотация.',tropes:['Второй шанс','Маленький городок'],files:[]},
+ {id:'demo-silence',title:'Там, где живёт тишина',author:'Пример автора',genre:'Триллеры',color:'#48313b',featured:true,demo:true,added:'2026-12-06',teaser:'У каждой тайны есть своя история.',description:'Вымышленная демонстрационная книга для проверки каталога.',tropes:['Тайны прошлого'],files:[]},
+ {id:'demo-moon',title:'Дом под луной',author:'Пример автора',genre:'Фэнтези',color:'#303d37',featured:true,demo:true,added:'2026-12-05',series:'Лунные хроники (пример)',number:1,teaser:'Начало истории, скрытой в лунном свете.',description:'Вымышленная демонстрационная книга. Первая часть примера серии.',tropes:['Магия','Тайны'],files:[]},
+ {id:'demo-night',title:'После полуночи',author:'Пример автора',genre:'Фэнтези',color:'#3b364d',demo:true,added:'2026-12-04',series:'Лунные хроники (пример)',number:2,description:'Вымышленная демонстрационная книга. Вторая часть примера серии.',tropes:['Магия'],files:[]}
+];
